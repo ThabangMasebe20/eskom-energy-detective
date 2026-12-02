@@ -58,9 +58,10 @@ jupyter notebook energy_detective.ipynb
 
 | File | What it is |
 |---|---|
-| `main.ipynb` | The full analysis, with the AI journey in the last section |
+| `energy_detective.ipynb` | The full analysis, with the AI journey in the last section |
 | `headline_visual.png` | The headline chart |
 | `README.md` | This file |
+| `ESK2033.csv` | This dataset |
 
 ## 👤 Author
 
