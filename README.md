@@ -78,7 +78,7 @@ jupyter notebook main.ipynb
 eskom-energy-detective/
 ├── energy_detective.ipynb            # Full analysis: load, clean, check, analyse, visualise
 ├── headline_visual.png   # Headline chart
-├── esk2033.csv           # Raw dataset
+├── ESK2033.csv           # Raw dataset
 └── README.md             # This file
 ```
 
